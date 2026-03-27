@@ -1,0 +1,85 @@
+2026-03-28 01:10:36,754 - root - INFO - Logging initialized.
+2026-03-28 02:26:05,028 - root - INFO - Logging initialized.
+2026-03-28 02:26:05,031 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:26:05,537 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-2014): API-key format invalid.
+2026-03-28 02:27:17,591 - root - INFO - Logging initialized.
+2026-03-28 02:27:17,592 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:27:18,179 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-2014): API-key format invalid.
+2026-03-28 02:28:35,551 - root - INFO - Logging initialized.
+2026-03-28 02:28:35,552 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:28:37,389 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-28 02:29:16,308 - root - INFO - Logging initialized.
+2026-03-28 02:29:16,309 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:29:16,721 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-1022): Signature for this request is not valid.
+2026-03-28 02:29:22,980 - root - INFO - Logging initialized.
+2026-03-28 02:29:22,981 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:29:23,522 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-1022): Signature for this request is not valid.
+2026-03-28 02:31:59,182 - root - INFO - Logging initialized.
+2026-03-28 02:31:59,184 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:31:59,473 - bot.client - INFO - Synchronizing time with Binance server...
+2026-03-28 02:31:59,826 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-1022): Signature for this request is not valid.
+2026-03-28 02:33:41,088 - root - INFO - Logging initialized.
+2026-03-28 02:33:41,089 - bot.client - DEBUG - API Key loaded: knOuX...PI1F2
+2026-03-28 02:33:41,089 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:33:41,090 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:33:41,478 - bot.client - INFO - Time synchronized. Offset: -13ms
+2026-03-28 02:33:41,824 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-1022): Signature for this request is not valid.
+2026-03-28 02:36:47,716 - root - INFO - Logging initialized.
+2026-03-28 02:36:47,717 - bot.client - DEBUG - API Key loaded: knOuX...PI1F2
+2026-03-28 02:36:47,717 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:36:47,717 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:36:48,087 - bot.client - INFO - Time synchronized. Offset: -10ms
+2026-03-28 02:36:48,619 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-28 02:37:39,306 - root - INFO - Logging initialized.
+2026-03-28 02:37:39,308 - bot.client - DEBUG - API Key loaded: knOuX...PI1F2
+2026-03-28 02:37:39,308 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:37:39,308 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:37:39,640 - bot.client - INFO - Time synchronized. Offset: -10ms
+2026-03-28 02:37:39,854 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-28 02:39:07,685 - root - INFO - Logging initialized.
+2026-03-28 02:39:07,686 - bot.client - DEBUG - API Key loaded: knOuX...PI1F2
+2026-03-28 02:39:07,686 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:39:07,687 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:39:08,088 - bot.client - INFO - Time synchronized. Offset: -11ms
+2026-03-28 02:39:08,288 - bot.client - ERROR - Failed to connect to Binance API: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-28 02:40:25,671 - root - INFO - Logging initialized.
+2026-03-28 02:40:25,672 - bot.client - DEBUG - API Key loaded: zmdfd...2mw3q
+2026-03-28 02:40:25,672 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:40:25,673 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:40:26,221 - bot.client - INFO - Time synchronized. Offset: -12ms
+2026-03-28 02:40:26,445 - bot.client - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 02:40:26,446 - bot.orders - INFO - Placing MARKET BUY order for 0.001 BTCUSDT...
+2026-03-28 02:40:26,604 - bot.orders - ERROR - API Error occurred: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-28 02:41:04,522 - root - INFO - Logging initialized.
+2026-03-28 02:41:04,523 - bot.client - DEBUG - API Key loaded: zmdfd...2mw3q
+2026-03-28 02:41:04,523 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:41:04,524 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:41:04,861 - bot.client - INFO - Time synchronized. Offset: -17ms
+2026-03-28 02:41:05,061 - bot.client - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 02:41:05,061 - bot.orders - INFO - Placing MARKET BUY order for 0.01 BTCUSDT...
+2026-03-28 02:41:05,217 - bot.orders - INFO - Order placed successfully. OrderID: 13000173271
+2026-03-28 02:41:05,217 - bot.orders - DEBUG - API Response: {'orderId': 13000173271, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ97901b1112e7d7357ea400', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774645865205}
+2026-03-28 02:41:42,042 - root - INFO - Logging initialized.
+2026-03-28 02:41:42,044 - bot.client - DEBUG - API Key loaded: zmdfd...2mw3q
+2026-03-28 02:41:42,044 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:41:42,044 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:41:42,491 - bot.client - INFO - Time synchronized. Offset: -15ms
+2026-03-28 02:41:42,783 - bot.client - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 02:41:42,783 - bot.orders - INFO - Placing LIMIT SELL order for 0.01 BTCUSDT...
+2026-03-28 02:41:42,932 - bot.orders - ERROR - API Error occurred: APIError(code=-4024): Limit price can't be lower than 62755.49.
+2026-03-28 02:42:08,310 - root - INFO - Logging initialized.
+2026-03-28 02:42:08,312 - bot.client - DEBUG - API Key loaded: zmdfd...2mw3q
+2026-03-28 02:42:08,312 - bot.client - DEBUG - API Secret length: 64
+2026-03-28 02:42:08,312 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:42:08,632 - bot.client - INFO - Time synchronized. Offset: -9ms
+2026-03-28 02:42:08,832 - bot.client - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 02:42:08,832 - bot.orders - INFO - Placing LIMIT SELL order for 0.01 BTCUSDT...
+2026-03-28 02:42:08,994 - bot.orders - INFO - Order placed successfully. OrderID: 13000175002
+2026-03-28 02:42:08,994 - bot.orders - DEBUG - API Response: {'orderId': 13000175002, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa81200c298cb849ed65226', 'price': '68000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774645928969}
+2026-03-28 02:43:42,917 - root - INFO - Logging initialized.
+2026-03-28 02:43:42,918 - asyncio - DEBUG - Using selector: KqueueSelector
+2026-03-28 02:43:43,406 - bot.client - INFO - Time synchronized. Offset: -8ms
+2026-03-28 02:43:43,729 - bot.client - INFO - Successfully connected to Binance Futures Testnet.
+2026-03-28 02:43:43,729 - bot.orders - INFO - Placing LIMIT SELL order for 0.01 BTCUSDT...
+2026-03-28 02:43:43,904 - bot.orders - INFO - Order placed successfully. OrderID: 13000177791
+2026-03-28 02:43:43,905 - bot.orders - DEBUG - API Response: {'orderId': 13000177791, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ83d77d86f5822e290f8a77', 'price': '68000.00', 'avgPrice': '0.00', 'origQty': '0.010', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1774646023865}
